@@ -1,9 +1,9 @@
 ﻿using System.Xml;
 
-internal class Program
+internal class bai1
 {
     
-    static void Main()
+    static void Main1()
     {
        Console.OutputEncoding = System.Text.Encoding.UTF8;
         string path= " dayso.txt";
